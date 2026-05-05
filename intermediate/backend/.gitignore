@@ -1,0 +1,7 @@
+[bn]in/
+[ob]j/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/

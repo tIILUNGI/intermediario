@@ -1,0 +1,14 @@
+# .gitignore for Intermediate project
+intermediate/backend/Intermediate.API/bin/
+intermediate/backend/Intermediate.API/obj/
+**/bin/
+**/obj/
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+node_modules/
+.next/
+dist/
+build/

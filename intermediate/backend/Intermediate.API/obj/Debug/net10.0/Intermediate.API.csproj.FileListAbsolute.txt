@@ -1,0 +1,9 @@
+/app/intermediate/backend/Intermediate.API/obj/Debug/net10.0/Intermediate.API.csproj.AssemblyReference.cache
+/app/intermediate/backend/Intermediate.API/obj/Debug/net10.0/rpswa.dswa.cache.json
+/app/intermediate/backend/Intermediate.API/obj/Debug/net10.0/Intermediate.API.GeneratedMSBuildEditorConfig.editorconfig
+/app/intermediate/backend/Intermediate.API/obj/Debug/net10.0/Intermediate.API.AssemblyInfoInputs.cache
+/app/intermediate/backend/Intermediate.API/obj/Debug/net10.0/Intermediate.API.AssemblyInfo.cs
+/app/intermediate/backend/Intermediate.API/obj/Debug/net10.0/Intermediate.API.csproj.CoreCompileInputs.cache
+/app/intermediate/backend/Intermediate.API/obj/Debug/net10.0/Intermediate.API.MvcApplicationPartsAssemblyInfo.cs
+/app/intermediate/backend/Intermediate.API/obj/Debug/net10.0/Intermediate.API.MvcApplicationPartsAssemblyInfo.cache
+/app/intermediate/backend/Intermediate.API/obj/Debug/net10.0/Intermediate.API.sourcelink.json
